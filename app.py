@@ -1,5 +1,5 @@
 ﻿def calculate_discounted_price(price, discount_percent):
-    discount = price * discount_percent / 100
+    discount = price * discount_percent / 10
     final_price = price - discount
     return round(final_price, 2)
 
